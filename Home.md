@@ -8,15 +8,14 @@ This document describes how to integrate the PHP SDK into your solution.
 
 ## Install PHP SDK Package
 
-Install the PHP SDK Package from or of ? your solution with composer or
+Install the PHP SDK Package of your solution with composer or
 download it from the GitHub repository and then run the composer update
 command in terminal to install all the dependencies.
 
 ## Merchant configuration
 
-As a merchant you need to send to the gateway some properties (Figure
-1). These properties must be put into an array and set with the
-following method (Figure 2). If you want integration with Apple Pay all
+As a merchant you need to send to the gateway some properties. These properties must be put into an array and set with the
+following method. If you want integration with Apple Pay all
 the properties that contains "Apple\_" must be added, otherwise those
 properties are not required.
 
@@ -49,7 +48,7 @@ return [     'merchant_identifier'       => '**********',    
 
 
 
-Figure 1 All the merchant configuration properties
+All the merchant configuration properties
 ```
 // load merchant configuration
 $merchantParams = include 'merchant_config.php';
@@ -289,7 +288,7 @@ options.
 
 The class for Redirect payment option is called "CCRedirect". This class
 can be used for Authorization or for Purchase command. For example, see
-the code below (Figure. 11.).
+the code below.
 
 ```
 <div>
@@ -329,7 +328,7 @@ the code below (Figure. 11.).
 
 The class for Redirect Installments payment option is called
 "InstallmentsCCRedirect". This class can be used for Purchase command.
-For example, see the code below (Figure 12).
+For example, see the code below.
 
 ```
 <div>
@@ -350,7 +349,7 @@ For example, see the code below (Figure 12).
 
 The class for Standard Checkout payment option is called "CCStandard".
 This class can be used for Authorization or for Purchase command. For
-example, see the code below (Figure 13).
+example, see the code below.
 
 
 
@@ -392,7 +391,7 @@ example, see the code below (Figure 13).
 
 The class for Standard Installments payment option is called
 "InstallmentsCCStandard". This class can be used for Purchase command.
-For example, see the code below (Figure 14).
+For example, see the code below.
 
 ```
 <div>
@@ -413,7 +412,7 @@ For example, see the code below (Figure 14).
 
 The class for Custom Checkout payment option is called "CCCustom". This
 class can be used for Authorization or for Purchase command. For
-example, see the code below (Figure 15).
+example, see the code below.
 
 ```
 div>
@@ -501,7 +500,7 @@ div>
 
 The class for Apple Pay payment option is called "ApplePayButton". This
 class can be used for Authorization or for Purchase command. First you
-need to set extra parameters for payment data, see Figure 17.
+need to set extra parameters for payment data, see below.
 
 ```
 $paymentData = [
@@ -523,7 +522,7 @@ $paymentData['country'] = 'AE';
 ```
 
 Now you can call the Apple Pay class to create the button for payment.
-For example, see the code below (Figure 18). [See merchant configuration
+For example, see the code below.[See merchant configuration
 for Apple Pay here](#integrations-steps).
 
 ```
@@ -653,8 +652,7 @@ Note that the MOTO (Mobile Order/ Telephone Order) channel allows you to
 process MOTO transactions through the Amazon Payment Services API only
 if you have already established a token for your customer's payment
 card.
-
-In Figure 22, you can see how to implement the recurring operation. You
+You can see how to implement the recurring operation. You
 need to know the token name of the transaction and to set it to the
 payment data object. If the token name is not known then the credit card
 details like card number, expiry date and security code are required to
@@ -695,7 +693,7 @@ defined billing cycle -- whether daily, weekly, monthly, or annual. You
 do so through a workflow that is not much different from the normal
 checkout process.
 
-In Figure 23, you can see how to implement the recurring operation. You
+You can see how to implement the recurring operation. You
 need to know the token name of the transaction and to set it to the
 payment data object. If the token name is not known then the credit card
 details like card number, expiry date and security code are required to
