@@ -415,7 +415,7 @@ class can be used for Authorization or for Purchase command. For
 example, see the code below.
 
 ```
-div>
+<div>
     <?php
     try {
         echo (new CCCustom())
@@ -465,7 +465,7 @@ The class for Custom Installments payment option is called
 "InstallmentsCCCustom". This class can be used for Purchase command. For
 example, 
 ```
-div>
+<div>
     <?php
     try {
         $installmentsPlansList = (new InstallmentsPlans())
